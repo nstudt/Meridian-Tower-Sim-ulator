@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Tower",
+  "description": "An autonomous virtual building simulation where up to 250 AI residents live, work, trade, govern themselves, and respond to resource gifts and global economic events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
